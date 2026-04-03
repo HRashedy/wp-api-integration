@@ -1,2 +1,3 @@
-# wp-api-integration
-wp api integration
+# API Integration
+
+Fetch and display external API data in WordPress.
