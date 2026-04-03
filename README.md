@@ -1,3 +1,8 @@
-# API Integration
+# WP API Integration Pro
 
-Fetch and display external API data in WordPress.
+Advanced API integration plugin with caching and error handling.
+
+## Features
+- External API fetch
+- Transient caching
+- REST endpoint
